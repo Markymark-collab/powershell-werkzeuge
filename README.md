@@ -21,6 +21,19 @@ Welche Endung wohin gehört, steht oben in `aufraeumen.ps1`. Die Protokolle für
 
 Anderer Ordner: `powershell -NoProfile -ExecutionPolicy Bypass -File aufraeumen.ps1 -Ordner "D:\Ablage"`
 
+## Doppelte finden
+
+Sucht in einem Ordner samt Unterordnern nach Dateien mit genau gleichem Inhalt, auch bei verschiedenen Namen.
+
+1. `Doppelte finden.cmd` doppelklicken und den Ordner wählen.
+2. Das Ergebnis lesen. Die größte Ersparnis steht oben, die ganze Liste liegt im Ordner `berichte`.
+
+Es liest nur und löscht nichts. Leere Dateien, Ordnerverweise und Dateien, die nur in der Cloud liegen, werden übersprungen.
+
+Vor dem Löschen von Hand: Kopien in Programm- oder Projektordnern werden dort oft gebraucht.
+
 ## Tests
 
-`powershell -NoProfile -ExecutionPolicy Bypass -File test\test.ps1`
+`powershell -NoProfile -ExecutionPolicy Bypass -File test\aufraeumen.test.ps1`
+
+`powershell -NoProfile -ExecutionPolicy Bypass -File test\doppelte.test.ps1`
